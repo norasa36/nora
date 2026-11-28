@@ -1,7 +1,7 @@
 {
  "ok": true,
  "source": "ESPN",
- "standing_en": "2nd in Saudi Pro League",
+ "standing_en": "3rd in Saudi Pro League",
  "live": [],
  "next": [
   {
@@ -305,9 +305,21 @@
    "name": "دوري روشن السعودي",
    "rows": [
     {
+     "team": "الهلال",
+     "team_en": "Al Hilal",
+     "rank": 1,
+     "p": "12",
+     "w": "11",
+     "d": "0",
+     "l": "1",
+     "gd": "+25",
+     "pts": "33",
+     "me": false
+    },
+    {
      "team": "القادسية",
      "team_en": "Al Qadsiah",
-     "rank": 1,
+     "rank": 2,
      "p": "13",
      "w": "10",
      "d": "1",
@@ -319,7 +331,7 @@
     {
      "team": "النصر",
      "team_en": "Al Nassr",
-     "rank": 2,
+     "rank": 3,
      "p": "13",
      "w": "10",
      "d": "1",
@@ -327,18 +339,6 @@
      "gd": "+16",
      "pts": "31",
      "me": true
-    },
-    {
-     "team": "الهلال",
-     "team_en": "Al Hilal",
-     "rank": 3,
-     "p": "11",
-     "w": "10",
-     "d": "0",
-     "l": "1",
-     "gd": "+23",
-     "pts": "30",
-     "me": false
     },
     {
      "team": "الاتحاد",
@@ -380,11 +380,11 @@
      "team": "الاتفاق",
      "team_en": "Al Ettifaq",
      "rank": 7,
-     "p": "12",
+     "p": "13",
      "w": "5",
      "d": "4",
-     "l": "3",
-     "gd": "+1",
+     "l": "4",
+     "gd": "-1",
      "pts": "19",
      "me": false
     },
@@ -738,5 +738,5 @@
    "no": "79"
   }
  ],
- "updated": "2026-11-28 18:21"
+ "updated": "2026-11-28 19:19"
 }
