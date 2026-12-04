@@ -2,14 +2,13 @@
  "ok": true,
  "source": "ESPN",
  "standing_en": "3rd in Saudi Pro League",
- "live": [],
- "next": [
+ "live": [
   {
    "id": "401900441",
    "date": "2026-12-04T17:30Z",
    "tbd": false,
-   "state": "pre",
-   "detail": "12/4 - 12:30 PM EST",
+   "state": "in",
+   "detail": "HT",
    "comp": "دوري روشن السعودي",
    "comp_en": "Saudi Pro League",
    "round": null,
@@ -18,12 +17,14 @@
    "home_en": "Al Nassr",
    "away_en": "Al Qadsiah",
    "nassr_home": true,
-   "hs": null,
-   "as": null,
+   "hs": "0",
+   "as": "0",
    "venue": "Al-Awwal Park",
    "city": "الرياض",
    "country": "السعودية"
-  },
+  }
+ ],
+ "next": [
   {
    "id": "401912567",
    "date": "2026-12-08T16:00Z",
@@ -157,6 +158,26 @@
    "away": "الخلود",
    "home_en": "Al Nassr",
    "away_en": "Al Kholood",
+   "nassr_home": true,
+   "hs": null,
+   "as": null,
+   "venue": "Al-Awwal Park",
+   "city": "الرياض",
+   "country": "السعودية"
+  },
+  {
+   "id": "401900826",
+   "date": "2027-01-15T15:05Z",
+   "tbd": false,
+   "state": "pre",
+   "detail": "1/15 - 10:05 AM EST",
+   "comp": "دوري روشن السعودي",
+   "comp_en": "Saudi Pro League",
+   "round": null,
+   "home": "النصر",
+   "away": "الرياض",
+   "home_en": "Al Nassr",
+   "away_en": "Al Riyadh",
    "nassr_home": true,
    "hs": null,
    "as": null,
@@ -738,5 +759,5 @@
    "no": "79"
   }
  ],
- "updated": "2026-12-04 20:16"
+ "updated": "2026-12-04 21:23"
 }
