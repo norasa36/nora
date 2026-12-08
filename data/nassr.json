@@ -2,14 +2,13 @@
  "ok": true,
  "source": "ESPN",
  "standing_en": "2nd in Saudi Pro League",
- "live": [],
- "next": [
+ "live": [
   {
    "id": "401912567",
    "date": "2026-12-08T16:00Z",
    "tbd": false,
-   "state": "pre",
-   "detail": "12/8 - 11:00 AM EST",
+   "state": "in",
+   "detail": "11'",
    "comp": "دوري أبطال آسيا للنخبة",
    "comp_en": "AFC Champions League Elite",
    "round": "مرحلة الدوري",
@@ -18,12 +17,14 @@
    "home_en": "Al-Gharafa",
    "away_en": "Al Nassr",
    "nassr_home": false,
-   "hs": null,
-   "as": null,
+   "hs": "0",
+   "as": "0",
    "venue": "Thani bin Jassim Stadium",
    "city": "الريان",
    "country": "قطر"
-  },
+  }
+ ],
+ "next": [
   {
    "id": "401900858",
    "date": "2026-12-12T17:30Z",
@@ -157,6 +158,26 @@
    "away": "الرياض",
    "home_en": "Al Nassr",
    "away_en": "Al Riyadh",
+   "nassr_home": true,
+   "hs": null,
+   "as": null,
+   "venue": "Al-Awwal Park",
+   "city": "الرياض",
+   "country": "السعودية"
+  },
+  {
+   "id": "401900431",
+   "date": "2027-01-21T17:30Z",
+   "tbd": false,
+   "state": "pre",
+   "detail": "1/21 - 12:30 PM EST",
+   "comp": "دوري روشن السعودي",
+   "comp_en": "Saudi Pro League",
+   "round": null,
+   "home": "النصر",
+   "away": "الاتفاق",
+   "home_en": "Al Nassr",
+   "away_en": "Al Ettifaq",
    "nassr_home": true,
    "hs": null,
    "as": null,
@@ -738,5 +759,5 @@
    "no": "79"
   }
  ],
- "updated": "2026-12-08 18:20"
+ "updated": "2026-12-08 19:17"
 }
