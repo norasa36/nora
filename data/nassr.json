@@ -2,28 +2,7 @@
  "ok": true,
  "source": "ESPN",
  "standing_en": "2nd in Saudi Pro League",
- "live": [
-  {
-   "id": "401912567",
-   "date": "2026-12-08T16:00Z",
-   "tbd": false,
-   "state": "in",
-   "detail": "61'",
-   "comp": "دوري أبطال آسيا للنخبة",
-   "comp_en": "AFC Champions League Elite",
-   "round": "مرحلة الدوري",
-   "home": "الغرافة",
-   "away": "النصر",
-   "home_en": "Al-Gharafa",
-   "away_en": "Al Nassr",
-   "nassr_home": false,
-   "hs": "0",
-   "as": "1",
-   "venue": "Thani bin Jassim Stadium",
-   "city": "الريان",
-   "country": "قطر"
-  }
- ],
+ "live": [],
  "next": [
   {
    "id": "401900858",
@@ -188,6 +167,27 @@
  ],
  "results": [
   {
+   "id": "401912567",
+   "date": "2026-12-08T16:00Z",
+   "tbd": false,
+   "state": "post",
+   "detail": "FT",
+   "comp": "دوري أبطال آسيا للنخبة",
+   "comp_en": "AFC Champions League Elite",
+   "round": "مرحلة الدوري",
+   "home": "الغرافة",
+   "away": "النصر",
+   "home_en": "Al-Gharafa",
+   "away_en": "Al Nassr",
+   "nassr_home": false,
+   "hs": "1",
+   "as": "3",
+   "venue": "Thani bin Jassim Stadium",
+   "city": "الريان",
+   "country": "قطر",
+   "res": "W"
+  },
+  {
    "id": "401900441",
    "date": "2026-12-04T17:30Z",
    "tbd": false,
@@ -291,35 +291,14 @@
    "city": "طشقند",
    "country": "أوزبكستان",
    "res": "W"
-  },
-  {
-   "id": "401900881",
-   "date": "2026-10-29T18:00Z",
-   "tbd": false,
-   "state": "post",
-   "detail": "FT",
-   "comp": "دوري روشن السعودي",
-   "comp_en": "Saudi Pro League",
-   "round": null,
-   "home": "النصر",
-   "away": "الخلود",
-   "home_en": "Al Nassr",
-   "away_en": "Al Kholood",
-   "nassr_home": true,
-   "hs": "5",
-   "as": "3",
-   "venue": "Al-Awwal Park",
-   "city": "الرياض",
-   "country": "السعودية",
-   "res": "W"
   }
  ],
  "form": [
   "W",
   "W",
   "W",
-  "L",
-  "W"
+  "W",
+  "L"
  ],
  "tables": {
   "ksa": {
@@ -583,9 +562,21 @@
      "me": false
     },
     {
+     "team": "النصر",
+     "team_en": "Al Nassr",
+     "rank": 4,
+     "p": "5",
+     "w": "4",
+     "d": "0",
+     "l": "1",
+     "gd": "+5",
+     "pts": "12",
+     "me": true
+    },
+    {
      "team": "Esteghlal FC",
      "team_en": "Esteghlal FC",
-     "rank": 4,
+     "rank": 5,
      "p": "6",
      "w": "3",
      "d": "2",
@@ -597,7 +588,7 @@
     {
      "team": "الوصل",
      "team_en": "Al Wasl",
-     "rank": 5,
+     "rank": 6,
      "p": "5",
      "w": "3",
      "d": "0",
@@ -605,18 +596,6 @@
      "gd": "+4",
      "pts": "9",
      "me": false
-    },
-    {
-     "team": "النصر",
-     "team_en": "Al Nassr",
-     "rank": 6,
-     "p": "4",
-     "w": "3",
-     "d": "0",
-     "l": "1",
-     "gd": "+3",
-     "pts": "9",
-     "me": true
     },
     {
      "team": "شباب الأهلي",
@@ -730,11 +709,11 @@
      "team": "الغرافة",
      "team_en": "Al-Gharafa",
      "rank": 16,
-     "p": "5",
+     "p": "6",
      "w": "0",
      "d": "0",
-     "l": "5",
-     "gd": "-9",
+     "l": "6",
+     "gd": "-11",
      "pts": "0",
      "me": false
     }
@@ -759,5 +738,5 @@
    "no": "79"
   }
  ],
- "updated": "2026-12-08 20:22"
+ "updated": "2026-12-08 21:16"
 }
