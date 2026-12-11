@@ -1,7 +1,7 @@
 {
  "ok": true,
  "source": "ESPN",
- "standing_en": "2nd in Saudi Pro League",
+ "standing_en": "3rd in Saudi Pro League",
  "live": [],
  "next": [
   {
@@ -317,9 +317,21 @@
      "me": false
     },
     {
+     "team": "القادسية",
+     "team_en": "Al Qadsiah",
+     "rank": 2,
+     "p": "15",
+     "w": "11",
+     "d": "1",
+     "l": "3",
+     "gd": "+22",
+     "pts": "34",
+     "me": false
+    },
+    {
      "team": "النصر",
      "team_en": "Al Nassr",
-     "rank": 2,
+     "rank": 3,
      "p": "14",
      "w": "11",
      "d": "1",
@@ -327,18 +339,6 @@
      "gd": "+17",
      "pts": "34",
      "me": true
-    },
-    {
-     "team": "القادسية",
-     "team_en": "Al Qadsiah",
-     "rank": 3,
-     "p": "14",
-     "w": "10",
-     "d": "1",
-     "l": "3",
-     "gd": "+21",
-     "pts": "31",
-     "me": false
     },
     {
      "team": "الأهلي",
@@ -488,11 +488,11 @@
      "team": "الفتح",
      "team_en": "Al Fateh",
      "rank": 16,
-     "p": "14",
+     "p": "15",
      "w": "2",
      "d": "3",
-     "l": "9",
-     "gd": "-16",
+     "l": "10",
+     "gd": "-17",
      "pts": "9",
      "me": false
     },
@@ -738,5 +738,5 @@
    "no": "79"
   }
  ],
- "updated": "2026-12-11 16:16"
+ "updated": "2026-12-11 17:21"
 }
