@@ -8,7 +8,7 @@
    "date": "2026-12-12T16:00Z",
    "tbd": false,
    "state": "in",
-   "detail": "25'",
+   "detail": "58'",
    "comp": "دوري روشن السعودي",
    "comp_en": "Saudi Pro League",
    "round": null,
@@ -18,7 +18,7 @@
    "away_en": "Al Shabab",
    "nassr_home": true,
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Al-Awwal Park",
    "city": "الرياض",
    "country": "السعودية"
@@ -398,9 +398,21 @@
      "me": false
     },
     {
+     "team": "الاتفاق",
+     "team_en": "Al Ettifaq",
+     "rank": 7,
+     "p": "15",
+     "w": "6",
+     "d": "4",
+     "l": "5",
+     "gd": "-1",
+     "pts": "22",
+     "me": false
+    },
+    {
      "team": "الشباب",
      "team_en": "Al Shabab",
-     "rank": 7,
+     "rank": 8,
      "p": "13",
      "w": "5",
      "d": "5",
@@ -412,25 +424,13 @@
     {
      "team": "الخلود",
      "team_en": "Al Kholood",
-     "rank": 8,
+     "rank": 9,
      "p": "15",
      "w": "5",
      "d": "5",
      "l": "5",
      "gd": "-6",
      "pts": "20",
-     "me": false
-    },
-    {
-     "team": "الاتفاق",
-     "team_en": "Al Ettifaq",
-     "rank": 9,
-     "p": "14",
-     "w": "5",
-     "d": "4",
-     "l": "5",
-     "gd": "-2",
-     "pts": "19",
      "me": false
     },
     {
@@ -485,11 +485,11 @@
      "team": "الحزم",
      "team_en": "Al Hazem",
      "rank": 14,
-     "p": "14",
+     "p": "15",
      "w": "3",
      "d": "4",
-     "l": "7",
-     "gd": "-3",
+     "l": "8",
+     "gd": "-4",
      "pts": "13",
      "me": false
     },
@@ -759,5 +759,5 @@
    "no": "79"
   }
  ],
- "updated": "2026-12-12 19:24"
+ "updated": "2026-12-12 20:19"
 }
