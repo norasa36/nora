@@ -6,10 +6,10 @@
  "next": [
   {
    "id": "401900852",
-   "date": "2026-12-16T17:30Z",
+   "date": "2026-12-16T16:00Z",
    "tbd": false,
    "state": "pre",
-   "detail": "12/16 - 12:30 PM EST",
+   "detail": "12/16 - 11:00 AM EST",
    "comp": "دوري روشن السعودي",
    "comp_en": "Saudi Pro League",
    "round": null,
@@ -46,10 +46,10 @@
   },
   {
    "id": "401900840",
-   "date": "2027-01-01T17:30Z",
+   "date": "2027-01-01T16:30Z",
    "tbd": false,
    "state": "pre",
-   "detail": "1/1 - 12:30 PM EST",
+   "detail": "1/1 - 11:30 AM EST",
    "comp": "دوري روشن السعودي",
    "comp_en": "Saudi Pro League",
    "round": null,
@@ -66,10 +66,10 @@
   },
   {
    "id": "401900836",
-   "date": "2027-01-07T17:30Z",
+   "date": "2027-01-07T16:30Z",
    "tbd": false,
    "state": "pre",
-   "detail": "1/7 - 12:30 PM EST",
+   "detail": "1/7 - 11:30 AM EST",
    "comp": "دوري روشن السعودي",
    "comp_en": "Saudi Pro League",
    "round": null,
@@ -126,10 +126,10 @@
   },
   {
    "id": "401900431",
-   "date": "2027-01-21T17:30Z",
+   "date": "2027-01-21T16:30Z",
    "tbd": false,
    "state": "pre",
-   "detail": "1/21 - 12:30 PM EST",
+   "detail": "1/21 - 11:30 AM EST",
    "comp": "دوري روشن السعودي",
    "comp_en": "Saudi Pro League",
    "round": null,
@@ -738,5 +738,5 @@
    "no": "79"
   }
  ],
- "updated": "2026-12-14 23:17"
+ "updated": "2026-12-15 07:25"
 }
