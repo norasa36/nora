@@ -2,14 +2,13 @@
  "ok": true,
  "source": "ESPN",
  "standing_en": "3rd in Saudi Pro League",
- "live": [],
- "next": [
+ "live": [
   {
    "id": "401900852",
    "date": "2026-12-16T16:00Z",
    "tbd": false,
-   "state": "pre",
-   "detail": "12/16 - 11:00 AM EST",
+   "state": "in",
+   "detail": "17'",
    "comp": "دوري روشن السعودي",
    "comp_en": "Saudi Pro League",
    "round": null,
@@ -18,12 +17,14 @@
    "home_en": "Al Fayha",
    "away_en": "Al Nassr",
    "nassr_home": false,
-   "hs": null,
-   "as": null,
+   "hs": "0",
+   "as": "1",
    "venue": "Al Majma'a Sport City Stadium",
    "city": "المجمعة",
    "country": "السعودية"
-  },
+  }
+ ],
+ "next": [
   {
    "id": "401912622",
    "date": "2026-12-27T16:00Z",
@@ -162,6 +163,26 @@
    "as": null,
    "venue": "Al Taawon Club Stadium",
    "city": "Buraidah",
+   "country": "السعودية"
+  },
+  {
+   "id": "401912562",
+   "date": "2027-02-08T18:15Z",
+   "tbd": false,
+   "state": "pre",
+   "detail": "2/8 - 1:15 PM EST",
+   "comp": "دوري أبطال آسيا للنخبة",
+   "comp_en": "AFC Champions League Elite",
+   "round": "مرحلة الدوري",
+   "home": "النصر",
+   "away": "الشمال",
+   "home_en": "Al Nassr",
+   "away_en": "Al-Shamal",
+   "nassr_home": true,
+   "hs": null,
+   "as": null,
+   "venue": "Al-Awwal Park",
+   "city": "الرياض",
    "country": "السعودية"
   }
  ],
@@ -738,5 +759,5 @@
    "no": "79"
   }
  ],
- "updated": "2026-12-16 18:26"
+ "updated": "2026-12-16 19:16"
 }
