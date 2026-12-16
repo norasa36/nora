@@ -1,29 +1,8 @@
 {
  "ok": true,
  "source": "ESPN",
- "standing_en": "3rd in Saudi Pro League",
- "live": [
-  {
-   "id": "401900852",
-   "date": "2026-12-16T16:00Z",
-   "tbd": false,
-   "state": "in",
-   "detail": "60'",
-   "comp": "دوري روشن السعودي",
-   "comp_en": "Saudi Pro League",
-   "round": null,
-   "home": "الفيحاء",
-   "away": "النصر",
-   "home_en": "Al Fayha",
-   "away_en": "Al Nassr",
-   "nassr_home": false,
-   "hs": "1",
-   "as": "2",
-   "venue": "Al Majma'a Sport City Stadium",
-   "city": "المجمعة",
-   "country": "السعودية"
-  }
- ],
+ "standing_en": "1st in Saudi Pro League",
+ "live": [],
  "next": [
   {
    "id": "401912622",
@@ -188,6 +167,27 @@
  ],
  "results": [
   {
+   "id": "401900852",
+   "date": "2026-12-16T16:00Z",
+   "tbd": false,
+   "state": "post",
+   "detail": "FT",
+   "comp": "دوري روشن السعودي",
+   "comp_en": "Saudi Pro League",
+   "round": null,
+   "home": "الفيحاء",
+   "away": "النصر",
+   "home_en": "Al Fayha",
+   "away_en": "Al Nassr",
+   "nassr_home": false,
+   "hs": "2",
+   "as": "4",
+   "venue": "Al Majma'a Sport City Stadium",
+   "city": "المجمعة",
+   "country": "السعودية",
+   "res": "W"
+  },
+  {
    "id": "401900858",
    "date": "2026-12-12T16:00Z",
    "tbd": false,
@@ -291,27 +291,6 @@
    "city": "الرياض",
    "country": "السعودية",
    "res": "W"
-  },
-  {
-   "id": "401900905",
-   "date": "2026-11-20T17:30Z",
-   "tbd": false,
-   "state": "post",
-   "detail": "FT",
-   "comp": "دوري روشن السعودي",
-   "comp_en": "Saudi Pro League",
-   "round": null,
-   "home": "الأهلي",
-   "away": "النصر",
-   "home_en": "Al Ahli",
-   "away_en": "Al Nassr",
-   "nassr_home": false,
-   "hs": "3",
-   "as": "1",
-   "venue": "King Abdullah Sports City",
-   "city": "جدة",
-   "country": "السعودية",
-   "res": "L"
   }
  ],
  "form": [
@@ -326,9 +305,21 @@
    "name": "دوري روشن السعودي",
    "rows": [
     {
+     "team": "النصر",
+     "team_en": "Al Nassr",
+     "rank": 1,
+     "p": "16",
+     "w": "13",
+     "d": "1",
+     "l": "2",
+     "gd": "+20",
+     "pts": "40",
+     "me": true
+    },
+    {
      "team": "الهلال",
      "team_en": "Al Hilal",
-     "rank": 1,
+     "rank": 2,
      "p": "14",
      "w": "12",
      "d": "1",
@@ -340,7 +331,7 @@
     {
      "team": "القادسية",
      "team_en": "Al Qadsiah",
-     "rank": 2,
+     "rank": 3,
      "p": "16",
      "w": "12",
      "d": "1",
@@ -348,18 +339,6 @@
      "gd": "+27",
      "pts": "37",
      "me": false
-    },
-    {
-     "team": "النصر",
-     "team_en": "Al Nassr",
-     "rank": 3,
-     "p": "15",
-     "w": "12",
-     "d": "1",
-     "l": "2",
-     "gd": "+18",
-     "pts": "37",
-     "me": true
     },
     {
      "team": "الأهلي",
@@ -461,11 +440,11 @@
      "team": "الفيحاء",
      "team_en": "Al Fayha",
      "rank": 12,
-     "p": "15",
+     "p": "16",
      "w": "3",
      "d": "6",
-     "l": "6",
-     "gd": "-4",
+     "l": "7",
+     "gd": "-6",
      "pts": "15",
      "me": false
     },
@@ -759,5 +738,5 @@
    "no": "79"
   }
  ],
- "updated": "2026-12-16 20:21"
+ "updated": "2026-12-16 21:16"
 }
