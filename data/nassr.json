@@ -8,7 +8,7 @@
    "date": "2026-12-16T16:00Z",
    "tbd": false,
    "state": "in",
-   "detail": "17'",
+   "detail": "60'",
    "comp": "دوري روشن السعودي",
    "comp_en": "Saudi Pro League",
    "round": null,
@@ -17,8 +17,8 @@
    "home_en": "Al Fayha",
    "away_en": "Al Nassr",
    "nassr_home": false,
-   "hs": "0",
-   "as": "1",
+   "hs": "1",
+   "as": "2",
    "venue": "Al Majma'a Sport City Stadium",
    "city": "المجمعة",
    "country": "السعودية"
@@ -386,51 +386,51 @@
      "me": false
     },
     {
-     "team": "نيوم",
-     "team_en": "Neom SC",
+     "team": "الشباب",
+     "team_en": "Al Shabab",
      "rank": 6,
      "p": "15",
+     "w": "6",
+     "d": "5",
+     "l": "4",
+     "gd": "+8",
+     "pts": "23",
+     "me": false
+    },
+    {
+     "team": "نيوم",
+     "team_en": "Neom SC",
+     "rank": 7,
+     "p": "16",
      "w": "7",
      "d": "2",
-     "l": "6",
-     "gd": "+5",
+     "l": "7",
+     "gd": "+3",
+     "pts": "23",
+     "me": false
+    },
+    {
+     "team": "الخلود",
+     "team_en": "Al Kholood",
+     "rank": 8,
+     "p": "16",
+     "w": "6",
+     "d": "5",
+     "l": "5",
+     "gd": "-5",
      "pts": "23",
      "me": false
     },
     {
      "team": "الاتفاق",
      "team_en": "Al Ettifaq",
-     "rank": 7,
+     "rank": 9,
      "p": "16",
      "w": "6",
      "d": "4",
      "l": "6",
      "gd": "-3",
      "pts": "22",
-     "me": false
-    },
-    {
-     "team": "الشباب",
-     "team_en": "Al Shabab",
-     "rank": 8,
-     "p": "14",
-     "w": "5",
-     "d": "5",
-     "l": "4",
-     "gd": "+6",
-     "pts": "20",
-     "me": false
-    },
-    {
-     "team": "الخلود",
-     "team_en": "Al Kholood",
-     "rank": 9,
-     "p": "15",
-     "w": "5",
-     "d": "5",
-     "l": "5",
-     "gd": "-6",
-     "pts": "20",
      "me": false
     },
     {
@@ -521,11 +521,11 @@
      "team": "الفتح",
      "team_en": "Al Fateh",
      "rank": 17,
-     "p": "15",
+     "p": "16",
      "w": "2",
      "d": "3",
-     "l": "10",
-     "gd": "-17",
+     "l": "11",
+     "gd": "-18",
      "pts": "9",
      "me": false
     },
@@ -759,5 +759,5 @@
    "no": "79"
   }
  ],
- "updated": "2026-12-16 19:16"
+ "updated": "2026-12-16 20:21"
 }
