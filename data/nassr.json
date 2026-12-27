@@ -8,7 +8,7 @@
    "date": "2026-12-27T16:00Z",
    "tbd": false,
    "state": "in",
-   "detail": "18'",
+   "detail": "61'",
    "comp": "دوري أبطال آسيا للنخبة",
    "comp_en": "AFC Champions League Elite",
    "round": "مرحلة الدوري",
@@ -18,7 +18,7 @@
    "away_en": "Al Wasl",
    "nassr_home": true,
    "hs": "0",
-   "as": "0",
+   "as": "1",
    "venue": "Al-Awwal Park",
    "city": "الرياض",
    "country": "السعودية"
@@ -759,5 +759,5 @@
    "no": "79"
   }
  ],
- "updated": "2026-12-27 19:18"
+ "updated": "2026-12-27 20:22"
 }
