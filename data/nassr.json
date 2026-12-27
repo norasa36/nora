@@ -2,14 +2,13 @@
  "ok": true,
  "source": "ESPN",
  "standing_en": "2nd in Saudi Pro League",
- "live": [],
- "next": [
+ "live": [
   {
    "id": "401912622",
    "date": "2026-12-27T16:00Z",
    "tbd": false,
-   "state": "pre",
-   "detail": "12/27 - 11:00 AM EST",
+   "state": "in",
+   "detail": "18'",
    "comp": "دوري أبطال آسيا للنخبة",
    "comp_en": "AFC Champions League Elite",
    "round": "مرحلة الدوري",
@@ -18,12 +17,14 @@
    "home_en": "Al Nassr",
    "away_en": "Al Wasl",
    "nassr_home": true,
-   "hs": null,
-   "as": null,
+   "hs": "0",
+   "as": "0",
    "venue": "Al-Awwal Park",
    "city": "الرياض",
    "country": "السعودية"
-  },
+  }
+ ],
+ "next": [
   {
    "id": "401900840",
    "date": "2027-01-01T16:30Z",
@@ -163,6 +164,26 @@
    "venue": "Al-Awwal Park",
    "city": "الرياض",
    "country": "السعودية"
+  },
+  {
+   "id": "401912553",
+   "date": "2027-02-15T18:15Z",
+   "tbd": false,
+   "state": "pre",
+   "detail": "2/15 - 1:15 PM EST",
+   "comp": "دوري أبطال آسيا للنخبة",
+   "comp_en": "AFC Champions League Elite",
+   "round": "مرحلة الدوري",
+   "home": "شباب الأهلي",
+   "away": "النصر",
+   "home_en": "Shabab Al Ahli",
+   "away_en": "Al Nassr",
+   "nassr_home": false,
+   "hs": null,
+   "as": null,
+   "venue": "Rashid Stadium",
+   "city": "دبي",
+   "country": "الإمارات"
   }
  ],
  "results": [
@@ -738,5 +759,5 @@
    "no": "79"
   }
  ],
- "updated": "2026-12-27 18:20"
+ "updated": "2026-12-27 19:18"
 }
