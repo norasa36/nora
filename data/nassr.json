@@ -2,14 +2,13 @@
  "ok": true,
  "source": "ESPN",
  "standing_en": "2nd in Saudi Pro League",
- "live": [],
- "next": [
+ "live": [
   {
    "id": "401900840",
    "date": "2027-01-01T16:30Z",
    "tbd": false,
-   "state": "pre",
-   "detail": "1/1 - 11:30 AM EST",
+   "state": "in",
+   "detail": "HT",
    "comp": "دوري روشن السعودي",
    "comp_en": "Saudi Pro League",
    "round": null,
@@ -18,12 +17,14 @@
    "home_en": "Al Nassr",
    "away_en": "Al Hilal",
    "nassr_home": true,
-   "hs": null,
-   "as": null,
+   "hs": "0",
+   "as": "1",
    "venue": "Al-Awwal Park",
    "city": "الرياض",
    "country": "السعودية"
-  },
+  }
+ ],
+ "next": [
   {
    "id": "401900836",
    "date": "2027-01-07T16:30Z",
@@ -163,6 +164,26 @@
    "venue": "Rashid Stadium",
    "city": "دبي",
    "country": "الإمارات"
+  },
+  {
+   "id": "401900804",
+   "date": "2027-03-11T20:00Z",
+   "tbd": true,
+   "state": "pre",
+   "detail": "TBD",
+   "comp": "دوري روشن السعودي",
+   "comp_en": "Saudi Pro League",
+   "round": null,
+   "home": "النصر",
+   "away": "الاتحاد",
+   "home_en": "Al Nassr",
+   "away_en": "Al Ittihad",
+   "nassr_home": true,
+   "hs": null,
+   "as": null,
+   "venue": null,
+   "city": null,
+   "country": null
   }
  ],
  "results": [
@@ -738,5 +759,5 @@
    "no": "79"
   }
  ],
- "updated": "2027-01-01 19:25"
+ "updated": "2027-01-01 20:23"
 }
